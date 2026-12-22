@@ -578,7 +578,7 @@ judgement.
 
 ---
 
-## D-018 · RESULT (partial) · 2026-12-23 · OT18 done; SP13 made, KILLED, reverted
+## D-018 · RESULT (partial) · 2026-12-23 · OT18 done; SP13 and OT13 made, KILLED, reverted
 
 **OT18 — done** (metaphysica `6e2f9e3`). The three appendix C trees read
 D_shadow_space + 1 = 13. No published value moved.
@@ -604,7 +604,16 @@ published rows, which it does not name:
 one integer agreeing with itself, not twelve checks. The +24 −12 balance that turns 276
 into 288 still has no derivation (D-012: NONE).
 
-**For the owner.** The classification is not in dispute: n is the bulk's 24, and 903
+**OT13 — kill condition fired; reverted** (made in `68f4ed7`, reverted in `587c690`). The named
+row `pneuma.n_bridge_pairs` moved 21 → 12 as stated. `pneuma.neural_gate_active` also
+moved, False → True. D-007 and D-012 mention that side effect ("heals the neural gate");
+D-018 does not name it. The gate's threshold is a typed 12, so once the count is 12 by
+construction the gate is True by construction and tests nothing.
+
+**For the owner, OT13.** To accept, name `neural_gate_active` in a new decision and
+revert `587c690`.
+
+**For the owner, SP13.** The classification is not in dispute: n is the bulk's 24, and 903
 generators under an "SO(24)" label is wrong. What is undecided is whether the rows above
 may move with it. To accept, name them in a new decision and revert `4387803`.
 
