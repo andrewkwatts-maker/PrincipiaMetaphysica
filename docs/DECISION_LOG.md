@@ -578,6 +578,38 @@ judgement.
 
 ---
 
+## D-018 · RESULT (partial) · 2026-12-23 · OT18 done; SP13 made, KILLED, reverted
+
+**OT18 — done** (metaphysica `6e2f9e3`). The three appendix C trees read
+D_shadow_space + 1 = 13. No published value moved.
+
+**SP13 — kill condition fired; reverted** (made in `c9310e9`, reverted in `4387803`).
+The decision names appendix H's SO(n) count. Making the change also moved these
+published rows, which it does not name:
+
+| Row | n = b₃ = 43 (current) | n = D_space = 24 (reverted) |
+|---|---|---|
+| `topology.so24_generators` (named) | 903 | 276 |
+| `topology.ancestral_roots` | 915 | 288 |
+| `topology.hidden_supports` | 790 | 163 |
+| `topology.sterile_ratio` | 0.13661 | 0.43403 |
+| `topology.sterile_angle` | 7.8518° | 25.7234° |
+| `terminal.metric_null_potential` | 0.98689 | 0.95833 |
+| `terminal.gauge_ghost_potential` | 0.02623 | 0.08333 |
+| `seal.verified` | False | True |
+| gates passed / failed | 59 / 12 | 71 / 0 |
+
+`gates.status` and `gates.omega_hash` follow the gate counts. The twelve gates (1, 3, 8,
+18, 24, 37, 40, 43, 49, 61, 66, 72) all read the root count, so their passing would be
+one integer agreeing with itself, not twelve checks. The +24 −12 balance that turns 276
+into 288 still has no derivation (D-012: NONE).
+
+**For the owner.** The classification is not in dispute: n is the bulk's 24, and 903
+generators under an "SO(24)" label is wrong. What is undecided is whether the rows above
+may move with it. To accept, name them in a new decision and revert `4387803`.
+
+---
+
 ## D-018 · 2026-10-01 · G5 · PRE-REGISTERED — act only on consensus
 
 **Rule.** A G5 action is taken on a root only where TWO independent classifications —
