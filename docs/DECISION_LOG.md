@@ -1182,3 +1182,27 @@ In the last case seed_24's better fit stands as evidence and must be reported as
 6. **Path.** Main path `4f53cda18c2baa0c` with the four action options above, `theory_uncertainty_policy = cited_only`, `re_t_adoption = calibrated`. It becomes the first internally consistent path. chi2 is unchanged by the action.
 
 **Left open.** Owner items 6 (second time), 7 (M_* input), 8 (moot unless YM returns), 9 (D-011 labels), 11 (computed). Reasons and the candidate table: metaphysica `docs/plan/MASTER_ACTION_SELECTION_2026-11-01.md`.
+
+## D-030 · 2026-11-11 · ACTION · RULED — holomorphic kinetic term, residual space, second time
+
+Entered late, on 2026-12-23: the code cites D-030, but this log had no entry. The bulk spinor's non-vanishing holomorphic kinetic form is the default, and `weyl` stays selectable. The full text, with the options for K_2 and the second time, is in metaphysica `docs/plan/programme/ACTION_SOLUTION_DESIGN.md`.
+
+## D-031 · 2026-12-23 · ACTION · RULED — the Standard Model is a declared input of the default action
+
+1. The 4D action carries SU(3)×SU(2)×U(1), three chiral generations, the Higgs and the Yukawa terms as declared inputs. New switch `action_matter_sector`: `sm_declared` (default) or `none` (the earlier action).
+2. Their geometric origin stays OPEN (D-011). `nonabelian_gauge_source` keeps failing until a geometry supplies a source.
+3. A check that passes because of a declared term reads "holds by input". It is counted apart from checks that follow from the reduction.
+4. For the 4D action only, this supersedes the "none" sector ruling of D-029 (ruling 2). The 26D action is unchanged.
+
+## D-032 · 2026-12-23 · ACTION · RULED — expansion comes from a scalar potential
+
+1. New switch `action_vacuum_sector`: `two_scalar_potential` (default), `constant_lambda` or `none`.
+2. Refinement of the ruling, in the approved plan: one scalar cannot do both jobs. The volume field must be heavy to pass the Cassini bound, and a field that evolves today must be extremely light. The default therefore has two scalars.
+3. The dark-energy scale and slope are FITTED, to the declared density and to the current w0. w_a is computed from them and published even where it disagrees with the published value.
+
+## D-033 · 2026-12-23 · PATHS · RULED — new layouts are switches; the most gates passed sets the default
+
+1. A new dimension count or layout is added as a switch, and the old ones stay selectable.
+2. The layout that passes the most gates becomes the default. A tie keeps the current default. The gates are committed before any candidate is scored.
+3. A gate that is not evaluable, provisional or passed only by a declared input scores zero. Agreement with measured data is reported and never scored.
+4. For layouts scored this way, this supersedes D-028 ruling 4 (the active path changes only by owner ruling).
